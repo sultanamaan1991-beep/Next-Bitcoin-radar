@@ -131,3 +131,9 @@ Candidate, sector, what it does, why 2031–2036 matters, stage, original thesis
 - **GEOD** Coinbase spot confirmed; Coinbase ~481M circulating vs ~753M others unresolved; Blockworks lists Nov 28 15.94M unlock (12.5M team), **not confirmed by official vesting/chain evidence**. Do not equate token to company equity or buyback tracker to audited customer revenue.
 - **Fervo** FRVO listed Nasdaq, but sustained MWh and water/thermal allegations unresolved; Nov 19 lawsuit and Jan 18/19 deadline are Muse-reported, original court docket not verified this run; allegations unproven.
 - **All remain WATCH** except x402 direct-token thesis REJECT; zero buy recommendations. No trades. Issues #2–#6 remain open. Weekly/monthly Muse scheduling still unverified.
+
+## 2026-12-01 first monthly audit
+- Muse November pack received https://docs.google.com/document/d/1HlZemfMU6LiUoELh87y-Cgy0JM0ciS9RB75YW61kBN4/edit ; found in Drive root, not designated folder. Three weekly packs found. Monthly recurrence not yet proven.
+- Audit archived [audits/2026-11-monthly-audit.md](audits/2026-11-monthly-audit.md), commit c70c6ae800cc554eace611d7213ff63dbbe322eb; monthly GitHub write confirmed.
+- Material correction: final GEOD tracker Nov $766,989 vs Oct $751,059 (+2.1%), not decline; still burn-derived, not audited customer receipts. No new retail routes. GEOD and FRVO remain WATCH, no buys. Promote MP Space and Varda research, downgrade GEOD/Fervo/Aalo vs initial thesis, reject LeRobot direct investment. 85 ranked per Muse, funding bias and score stagnation require correction. No holdings supplied.
+- December priorities: issues #2/#3, Dec 8/28 unverified GEOD vesting dates, Varda W-7, Jan 1 Fervo commissioning, fix monthly Drive placement. Require non-funding discovery and customer-side proof.
